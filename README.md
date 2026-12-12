@@ -32,7 +32,6 @@ Install Flutter and Android Studio (or another supported emulator). Check your F
 flutter --version
 ```
 
-Write the first line of that output here before submitting:
 - Flutter version used: 3.50.0
 - Dart version: 3.14.0
 
