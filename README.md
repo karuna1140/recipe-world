@@ -91,3 +91,16 @@ The API service provides functions to:
 ## Local Data Storage
 
 The application uses SharedPreferences to store favorite recipes locally. Saved favorites remain available after restarting the application.
+
+## API Endpoints
+
+Recipe World uses the following TheMealDB API endpoints:
+
+| Endpoint | Purpose |
+|---|---|
+| `categories.php` | Retrieves meal categories |
+| `filter.php?c=Category` | Retrieves meals by category |
+| `lookup.php?i=MealID` | Retrieves detailed meal information |
+| `search.php?s=MealName` | Searches meals by name |
+
+All API requests are managed through the `MealApi` service class.
