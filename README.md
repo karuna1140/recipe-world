@@ -67,3 +67,27 @@ Create a `screenshots` folder and place your actual emulator screenshots inside 
 - [ ] Make at least 10 meaningful commits over the project period.
 - [ ] Confirm `build/` and `.dart_tool/` are not committed.
 - [ ] Submit the GitHub repository URL before December 12, 2026.
+
+
+## Application Architecture
+
+The Recipe World application follows a simple folder-based structure.
+
+- models: Contains Category and Meal data models.
+- services: Handles API requests and local favorite storage.
+- screens: Contains Home, Search, Favorites, Meal List, and Meal Details screens.
+- widgets: Contains reusable meal card components.
+
+## API Integration
+
+The application uses TheMealDB API to retrieve recipe information.
+
+The API service provides functions to:
+- Fetch meal categories.
+- Fetch meals by category.
+- Retrieve detailed meal information.
+- Search meals by name.
+
+## Local Data Storage
+
+The application uses SharedPreferences to store favorite recipes locally. Saved favorites remain available after restarting the application.
