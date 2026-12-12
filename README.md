@@ -104,3 +104,6 @@ Recipe World uses the following TheMealDB API endpoints:
 | `search.php?s=MealName` | Searches meals by name |
 
 All API requests are managed through the `MealApi` service class.
+
+## Favorites
+Users can add and remove favorite recipes using the heart icon. Favorites are saved on the device using SharedPreferences, so they remain after restarting the app.
