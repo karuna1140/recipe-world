@@ -110,3 +110,6 @@ Users can add and remove favorite recipes using the heart icon. Favorites are sa
 
 ## Navigation
 The app has three main sections: Home, Search, and Favorites. Users can switch between them using the bottom navigation bar.
+
+## Error Handling
+The app displays loading indicators while fetching data. If an error occurs, it shows an error message and a Retry button.
