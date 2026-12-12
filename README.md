@@ -113,3 +113,6 @@ The app has three main sections: Home, Search, and Favorites. Users can switch b
 
 ## Error Handling
 The app displays loading indicators while fetching data. If an error occurs, it shows an error message and a Retry button.
+
+## Developer
+Developed by Gurung Karuna as a Flutter final mobile application project.
