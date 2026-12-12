@@ -1,0 +1,30 @@
+RECIPE WORLD - SETUP
+
+1. Install Flutter and Android Studio, then create/start an Android emulator.
+2. Extract this ZIP file.
+3. Open a terminal in the extracted recipe_explorer folder.
+4. Run:
+      flutter create .
+      flutter pub get
+      flutter run
+   If Flutter asks to overwrite files, keep the existing lib and pubspec.yaml files.
+5. Add internet permission if it is not already present:
+   Open android/app/src/main/AndroidManifest.xml and add this line above <application>:
+      <uses-permission android:name="android.permission.INTERNET"/>
+6. Change the About information in lib/screens/home_screen.dart:
+      Your Name
+      YOUR_STUDENT_ID
+   Replace with your actual details. Add your photo to the About dialog/screen.
+7. To change the Android launcher label, open android/app/src/main/AndroidManifest.xml
+   and set android:label="Recipe World" on the <application> element.
+8. Take at least three screenshots from your running app and add them to README.md.
+9. Run flutter --version and add the first line to README.md.
+10. Read and understand each file. Your instructor may ask you to modify the code live.
+11. GitHub: use the professor's instructions. Make at least 10 meaningful commits;
+    do not upload build/ or .dart_tool/.
+
+IMPORTANT:
+This package contains the app source and setup files. Platform folders (android/ios)
+are generated for your installed Flutter version by `flutter create .`.
+The student must test on their own emulator and complete personal information,
+screenshots, GitHub commits, and repository submission.
