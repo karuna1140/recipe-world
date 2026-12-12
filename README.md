@@ -107,3 +107,6 @@ All API requests are managed through the `MealApi` service class.
 
 ## Favorites
 Users can add and remove favorite recipes using the heart icon. Favorites are saved on the device using SharedPreferences, so they remain after restarting the app.
+
+## Navigation
+The app has three main sections: Home, Search, and Favorites. Users can switch between them using the bottom navigation bar.
