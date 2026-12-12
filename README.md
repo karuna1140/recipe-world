@@ -1,11 +1,10 @@
 # Recipe World – Final Mobile App Project
 
 ## Student information
-- Name: **Your Name**
-- Student ID: **YOUR_STUDENT_ID**
-- App name: **Recipe World**
+- Name: Gurung Karuna
+- Student ID: 2024791140
+- App name: Recipe World
 
-> Before submission, replace the name and student ID above and in `lib/screens/home_screen.dart`. Add your own photo to the About screen if required by your instructor.
 
 ## Description
 Recipe World is a Flutter recipe browsing app powered by TheMealDB API. Users can browse categories, view meals, search by name, read recipe details, and save favorites on their device.
@@ -34,7 +33,8 @@ flutter --version
 ```
 
 Write the first line of that output here before submitting:
-- Flutter version used: **ADD YOUR FLUTTER VERSION**
+- Flutter version used: 3.50.0
+- Dart version: 3.14.0
 
 ## Run the app
 1. Clone the GitHub repository.
