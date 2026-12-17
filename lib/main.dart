@@ -15,7 +15,7 @@ class RecipeExplorerApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const seed = Color(0xFF287A65);
+    const seed = Colors.deepOrange;
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Recipe World',
@@ -23,7 +23,7 @@ class RecipeExplorerApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: seed),
         scaffoldBackgroundColor: const Color(0xFFF7F8F5),
         appBarTheme: const AppBarTheme(
-          backgroundColor: Color(0xFF287A65),
+          backgroundColor: Colors.deepOrange,
           foregroundColor: Colors.white,
           centerTitle: false,
         ),
